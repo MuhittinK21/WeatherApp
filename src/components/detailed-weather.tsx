@@ -44,19 +44,12 @@ const DetailedWeather = ({ data }: CurrentWeatherProps) => {
         <div className="grid grid-cols-2 text-lg gap-y-4 gap-x-2 details">
             {details.map((detail) => {
                 return (
-                    <div
-                        key={detail.title}
-                        className="flex items-center gap-2"
-                    >
-                        {/* todayInfo */}
+                    <div key={detail.title} className="flex items-center gap-2">
                         <detail.icon className="w-6 h-6 text-orange-400" />
-                        {/* detailsIcon */}
 
                         <div className="flex flex-col">
                             <div className="text-gray-300">{detail.title}</div>
-                            {/* detailsTitle */}
                             <div className="font-medium text-white">{detail.value}</div>
-                            {/* detailsValue */}
                         </div>
                     </div>
                 )

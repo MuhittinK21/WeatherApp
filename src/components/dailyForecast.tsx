@@ -69,22 +69,17 @@ const DailyForecast = ({ data }: DailyForecastProps) => {
   return (
     <div className="p-4 text-white bg-white border-none bg-opacity-5 rounded-xl">
       <h3 className="mb-4 text-2xl font-bold text-gray-100">Daily forecast</h3>
-      {/* className="mb-2 text-xl font-bold text-gray-100" */}
-      {/* dailyForecastTitle */}
+
       <div className="flex gap-4 py-2 overflow-x-auto scrollbar-hide">
-        {/* daily-forecast-container */}
         {nextDays.map((day) => {
           return <div key={day.date} className="flex flex-col items-center text-lg min-w-[120px]">
-            {/* daily-item */}
 
             <div className="">
               <p className="font-medium text-gray-100">{formatDate(day.date)}</p>
-              {/* dailyDate */}
             </div>
 
             <div className="flex-shrink-0">
               <img className="w-20 h-20"
-                // hourlyIcon
                 src={`https://openweathermap.org/img/wn/${day.weather.icon}@2x.png`}
               />
             </div>

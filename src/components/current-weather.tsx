@@ -37,9 +37,9 @@ const CurrentWeather = ({ data, forecastData, locationName }: CurrentWeatherProp
     function CurrentDate() {
         const today = new Date();
         const formattedDate = today.toLocaleDateString(undefined, {
-            weekday: "short",    // e.g. Saturday
+            weekday: "short",    
             year: "numeric",
-            month: "long",      // e.g. October
+            month: "long",      
             day: "numeric"
         });
         return <p>{formattedDate}</p>;
@@ -59,15 +59,11 @@ const CurrentWeather = ({ data, forecastData, locationName }: CurrentWeatherProp
 
                 <div className="flex items-center gap-3 mt-2">
                     <p className="font-extrabold text-7xl">{formatTemp(temp)}</p>
-                    {/* weatherDegree */}
                     <img className="w-20 h-20" src={`https://openweathermap.org/img/wn/${currentWeather.icon}@4x.png`} />
-                    {/* weatherDegreeIcon */}
                 </div>
 
                 <p className="text-2xl text-gray-200 capitalize">{currentWeather.description}</p>
-                {/* weatherDegreeState */}
                 <p className="mt-1 text-xl text-gray-300">{formatTemp(temp_min)} / {formatTemp(temp_max)}</p>
-                {/* minmaxTemp */}
 
                 <Separator className="my-4 bg-gray-700" />
             </main>

@@ -93,35 +93,6 @@ const WeatherDashboard = () => {
 
 
     return (
-        // <div className="min-h-screen p-6 mx-auto text-white bg-gray-900 max-w-7xl">
-        //     <h1 className="mb-8 text-5xl font-extrabold text-center text-blue-300">Weather Forecast</h1>
-        //     <div className="mb-8">
-        //         <CitySearch />
-        //     </div>
-
-        //     {/* <div className="weatherCard"> */}
-        //     <div className="flex flex-col gap-8 lg:flex-row">
-        //         <div className="flex flex-col flex-1 gap-6 p-6 shadow-lg bg-blue-600/10 rounded-xl">
-        //             {weatherQuery.data && forecastQuery.data && <CurrentWeather data={weatherQuery.data} forecastData={forecastQuery.data} locationName={locationName} />}
-        //             <div className="details">
-        //                 {weatherQuery.data && <DetailedWeather data={weatherQuery.data} />}
-        //             </div>
-        //         </div>
-
-
-        //         <div className="flex flex-col flex-1 gap-6 p-6 shadow-lg bg-lightblue-700/50 rounded-xl">
-        //             <div className="p-6 shadow-lg bg-blue-500/30 rounded-xl">
-        //                 {forecastQuery.data && <HourlyTemp data={forecastQuery.data} />}
-        //             </div>
-        //             <div className="p-6 shadow-lg bg-blue-300/10 rounded-xl">
-        //                 {forecastQuery.data && <DailyForecast data={forecastQuery.data} />}
-        //             </div>
-        //         </div>
-
-        //     </div>
-
-        // </div>
-        // <div className="min-h-screen p-6 text-white bg-gray-900">
         <div className="mx-auto max-w-7xl">
             <h1 className="mb-8 text-5xl font-extrabold text-center text-blue-300">Weather Forecast</h1>
 
@@ -130,19 +101,15 @@ const WeatherDashboard = () => {
             </div>
 
             <div className="flex flex-col gap-8 lg:flex-row">
-                {/* className="weatherCard" */}
 
                 <div className="flex flex-col flex-1 gap-6 p-6 shadow-lg bg-blue-600/10 rounded-xl">
 
                     <div >
-                        {/* <h2 className="mb-4 text-4xl font-bold text-gray-100"> */}
-                            {/* {params.cityName}{weatherQuery.data ? `, ${weatherQuery.data.sys.country}` : ""}</h2> */}
                         {weatherQuery.data && forecastQuery.data &&
                             <CurrentWeather data={weatherQuery.data} forecastData={forecastQuery.data} locationName={locationName}/>
                         }
                     </div>
-                    <div >
-                        {/* className="details" */}
+                    <div>
                         {weatherQuery.data && <DetailedWeather data={weatherQuery.data} />}
                     </div>
 
@@ -150,12 +117,10 @@ const WeatherDashboard = () => {
                 </div>
 
                 <div className="flex flex-col flex-1 gap-6 p-6 shadow-lg bg-lightblue-700/50 rounded-xl">
-                    {/* className="weatherDetails" */}
                     <div className="p-6 shadow-lg bg-blue-500/30 rounded-xl">
                         {forecastQuery.data && <HourlyTemp data={forecastQuery.data} />}
                     </div>
                     <div className="p-6 shadow-lg bg-blue-300/10 rounded-xl">
-                        {/* className="weekWeather" */}
                         {forecastQuery.data && <DailyForecast data={forecastQuery.data} />}
                     </div>
                 </div>

@@ -7,7 +7,6 @@ import DetailedWeather from "../components/detailed-weather";
 import HourlyTemp from "../components/hourlyTemp";
 import DailyForecast from "../components/dailyForecast";
 import CitySearch from "../components/city-search";
-// import { Separator } from "../components/ui/separator";
 
 const CityPage = () => {
     const [searchParams] = useSearchParams();
@@ -43,7 +42,6 @@ const CityPage = () => {
                 </div>
 
                 <div className="flex flex-col gap-8 lg:flex-row">
-                    {/* className="weatherCard" */}
 
                     <div className="flex flex-col flex-1 gap-6 p-6 shadow-lg bg-blue-600/10 rounded-xl">
 
@@ -55,19 +53,16 @@ const CityPage = () => {
                             }
                         </div>
                         <div>
-                            {/* className="details" */}
                             {weatherQuery.data && <DetailedWeather data={weatherQuery.data} />}
                         </div>
 
                     </div>
 
                     <div className="flex flex-col flex-1 gap-6 p-6 shadow-lg bg-lightblue-700/50 rounded-xl">
-                        {/* className="weatherDetails" */}
                         <div className="p-6 shadow-lg bg-blue-500/30 rounded-xl">
                             {forecastQuery.data && <HourlyTemp data={forecastQuery.data} />}
                         </div>
                         <div className="p-6 shadow-lg bg-blue-300/10 rounded-xl">
-                            {/* className="weekWeather" */}
                             {forecastQuery.data && <DailyForecast data={forecastQuery.data} />}
                         </div>
                     </div>
